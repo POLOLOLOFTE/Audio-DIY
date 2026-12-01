@@ -105,7 +105,7 @@ but there are two effects that have two potenziometers:
 | **Main PCB** | 1 | the one in the main folder | you can make it yourself or let it make from: (ex. JLCPCB / PCBWay) | $5/10 |
 | **Soder** | 1 | For soder everything | you can buy it even localy | Variable |
 | **Wire** | A bit for connecting things togheder | You can get it everywere | every type is great | Variable |
-| **3d case** | for get a house to everything | [#printing legion](https://hackclub.enterprise.slack.com/archives/C083P4FJM46/p1796137857045789) | $23.75 | 
+| **3d case** | 1 (four pieces) | #printing legion or other services | [#printing legion](https://hackclub.enterprise.slack.com/archives/C083P4FJM46/p1796137857045789) | $23.75 |
 
 
 TEMPORALY MESSAGE TO THE REVIEWER
