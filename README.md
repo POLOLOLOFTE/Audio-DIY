@@ -4,18 +4,18 @@ An audio console where you can play with real time music!
 ## Descpription:
 This is an Audio modificator in real time so you can controll how the audio sounds and give it some DJ style effects and it's open source so you can download the premade code or just code it yourself however you want
 
-> **Note:** This is NOT a toy but neather a professional equipment.
+> **Note:** This is NOT a toy but not even a professional equipment.
 
-this work with a 'ESP32 DevKit V1 30pin' and another board called codec and it's the board that take the analog input and convert it in digital numbers: 0 and 1
+this work with a 'ESP32 DevKit V1 30pin' and another board called ADC CODEC and it's the board that take the analog input and campionize it into frames so the Esp can read it
 
 ### Reasons:
 
-i made this because i love music and i use to "play" with an old amplificators settings: there was only a filter for low and high frequences sound😭
+i made this because i love music and i use to "play" with an old amplificators settings: there was only a filter for low and high frequences sound😭 and t's cool to tue your music yourself
 
 ## Assebly
-it's preatty simple you gotta to soder with a sodering iron all of the things: like resistors, capacitors and screw connectors.
+it's preatty simple you gotta to soder with a sodering iron all the things: like resistors, capacitors and screw connectors.
 
-i have tryed to make it easy as possible but the controllers for the potenziometers is not soderable trough board so it won't be as easy as the other components
+i have tryed to make it easy as possible but the controllers for the potenziometers is not a THT componets so it won't be as easy as the other components
 
 the rest is not that kind of easy but still simple when you know how it works:
 
@@ -25,23 +25,24 @@ trough some wire and you have to be near the schematic of the wires if you don't
 
 and after this work you have to connect the mess (mine is going to be for sure it) to the pcb by the 22 screw connector
 
-> **REMEMBER:** Lable every wire that gose in the pcb! with a number and a letter (for example P2: it's the second potenziometer).
+> **HELP FOR YOU ❤️ :** Lable every wire that goes in the pcb! with a number and a letter (for example P2: it's the second potenziometer).
 
-for just not have all the wire and board hanging there you can print on a 3d printer the customizable at pcb-extra/3d/customizable case
+for just not have all the wire and board hanging there you can print on a 3d printer the customizable at pcb-extra/3d/customizable case that i made in this week but the base for it i made it in week 2
 
 and you have included all of the pieces and the 3d model.
 
-for the case you have to go to my other reposty: freedigital amp case and you got the instructions for mounting it. but this board hasn't got any screw so it's mounted with hot glue(i know it's not professional but it work well)
+for the case you have to go to my other reposity: freedigital amp case and you got the instructions for mounting it. but this board hasn't got any screw so it's mounted with hot glue (i know it's not professional but it work well)
+
 an then there are the buttons (i choose to use some bipolar metal ones: they look sick) and potenziometers that goes in with the screw and the leds: just hot glue them
 
 ## INPUT and OUTPUT
-the board has got 2 inputs:
+**the board has got 2 inputs:**
 
-the usb type c of the esp32 Devkit V1 30pin (for power)
+the usb type C of the esp32 Devkit V1 30pin (for power)
 
 the jack (the one soder on the board)
 
-and it has got one output:
+**and it has got one output:**
 
 the jack on the other card (Analog Codec)
 
@@ -51,9 +52,9 @@ The sound is controlled with 6 switch and 8 potenziometers, and they work all in
 ### Let's talk about buttons to press!
 if you use the the default code here are the things that you can do:
 
-if you press any button you arledy strarting to change the sound of the input but the real magic comes with the potenziometers and you take controll of the audio compleatlly
+if you press any button you arledy strarting to change the sound of the input but the real magic comes with the potenziometers and you take control of the audio completally
 
-there is a single potenziometers for thoose sounds that controls the power:
+there is a single potenziometer for thoose sounds that controls the power:
 - pitch changer
 - flangers
 - reverb
@@ -107,8 +108,6 @@ but there are two effects that have two potenziometers:
 | **Wire** | A bit for connecting things togheder | You can get it everywere | every type is great | Variable |
 | **3d case** | 1 (four pieces) | #printing legion or other services | [#printing legion](https://hackclub.enterprise.slack.com/archives/C083P4FJM46/p1796137857045789) | $23.75 |
 
-
-TEMPORALY MESSAGE TO THE REVIEWER
 
 I KNOW THAT THE BOM TABLE IN HALF LIFE IS DIFFERENT BUT I HAD TO CHANGE THE LINK OF THE PARTS BECAUSE NOW IT POINTS TO THE MESAGE IN THE CHANNEL
 
