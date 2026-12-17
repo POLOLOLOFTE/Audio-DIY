@@ -86,7 +86,7 @@ but there are two effects that have two potenziometers:
 
 
 # Components that you Need
-
+(i have written them by hand so if there are som inconguence between my bom and my page no worry)
 
 
 | Piece | Quantity | Notes | Link | USD |
