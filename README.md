@@ -108,5 +108,5 @@ but there are two effects that have two potenziometers:
 | **3d case** | 1 (four pieces) | #printing legion or other services | [#printing legion](https://hackclub.enterprise.slack.com/archives/C083P4FJM46/p1796137857045789) | $23.75 |
 
 
-I KNOW THAT THE BOM TABLE IN HALF LIFE IS DIFFERENT BUT I HAD TO CHANGE THE LINK OF THE PARTS BECAUSE NOW IT POINTS TO THE MESAGE IN THE CHANNEL
+I KNOW THAT THE BOM TABLE IN HALF LIFE IS DIFFERENT BUT I HAD TO CHANGE THE LINK OF THE PARTS BECAUSE NOW IT POINTS TO THE MESAGE IN THE CHANNEL AND I WRITTEN IT BY HAND
 
